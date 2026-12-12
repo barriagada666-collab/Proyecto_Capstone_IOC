@@ -1,6 +1,6 @@
 # Proyecto Capstone IOC
 
-[![Documentación](https://img.shields.io/badge/Documentaci%C3%B3n-64748b?style=for-the-badge&logoColor=white&logo=readthedocs)](https://github.com/barriagada666-collab/Proyecto_Capstone_IOC)
+[![Documentación](https://img.shields.io/badge/Documentaci%C3%B3n-0ea5e9?style=for-the-badge&labelColor=0c4a6e&logo=readthedocs&logoColor=white)](https://github.com/barriagada666-collab/Proyecto_Capstone_IOC)
 [![APY](https://img.shields.io/badge/Evidencias-3%20fases-0ea5e9?style=for-the-badge&labelColor=0c4a6e)](#estructura)
 
 Documentación del **Proyecto Capstone** (Instituto Profesional IOC): evidencias
